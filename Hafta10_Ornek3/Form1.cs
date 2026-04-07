@@ -24,7 +24,7 @@ namespace Hafta10_Ornek3
                 metin += System.DateTime.Now.ToString();
             }
             listBox1.Items.Add(metin);
-            label2.Text = "Toplam mesaj sayýsý {listBox1.Items.Count.ToString()}";
+            label2.Text = "Toplam mesaj sayÃ½sÃ½:"+listBox1.Items.Count.ToString();
         }
     }
 }
